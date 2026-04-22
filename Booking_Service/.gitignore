@@ -1,0 +1,76 @@
+# =========================
+# Node modules
+# =========================
+node_modules/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+backend/.env*
+frontend/.env*
+mobile/.env*
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build folders
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Vite / React
+# =========================
+.vite/
+.cache/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Database files (IMPORTANT)
+# =========================
+*.sqlite
+*.db
+*.mdb
+*.ldf
+
+# =========================
+# Uploads / temp
+# =========================
+uploads/
+tmp/
+temp/
+
+# =========================
+# Expo (React Native)
+# =========================
+.expo/
+.expo-shared/
+
+# =========================
+# Mac / Linux hidden
+# =========================
+*.pid
+*.seed
+*.pid.lock
